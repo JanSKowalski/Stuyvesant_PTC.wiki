@@ -2,4 +2,9 @@
 
 ## Hello there! 
 
-So, welcome! If you've gotten this far into the repository, I imagine you're either curious or want to contribute. Maybe a little of both. 
+So, welcome! Good for you, getting this far into the repository.
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
