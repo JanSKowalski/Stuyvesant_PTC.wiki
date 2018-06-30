@@ -4,6 +4,12 @@
 
 So, welcome! Good for you, getting this far into the repository.
 
+This is a test bed. You want to try new skills. You want to build a new system. You want to experience control. Whatever your cup of tea might be.
+
+Twice a year, ~3,500 parents, ~280 student volunteers, and one school administration will rely on **_you_** and**_your_** software to manage their night.
+
+
+
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
