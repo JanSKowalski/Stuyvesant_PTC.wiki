@@ -7,7 +7,7 @@ As it happens, they also make for some pretty good reading as well. Enjoy, and c
 ### Bug Barrow Error (Jan Kowalski '18)
 
 
-### 
+### SQL DROPs (Jan Kowalski '18)
 
 
 ## Features List
