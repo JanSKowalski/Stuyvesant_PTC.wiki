@@ -15,7 +15,3 @@ As you might have seen from the pages list, the information has been roughly spl
 
 
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
