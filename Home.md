@@ -1,6 +1,5 @@
-Welcome to the Stuyvesant_PTC wiki!
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+# Stuyvesant PTC Site Wiki
+
+## Hello there! 
+
+So, welcome! If you've gotten this far into the repository, I imagine you're either curious or want to contribute. Maybe a little of both. 
