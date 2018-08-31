@@ -8,11 +8,10 @@ This is a list of the tools and environment used for the website
 File Structure of notable files
 
 
-`/var/www/...`
+`/var/www/...
+    … FlaskApp/
 
-`… FlaskApp/`
-
-	`…	FlaskApp/`
+	…	FlaskApp/`
 
 		`…	__init.py__`
 		`…	static/`
