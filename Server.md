@@ -11,6 +11,7 @@ File Structure of notable files
 `/var/www/...`
 
 `… FlaskApp/`
+
 	`…	FlaskApp/`
 
 		`…	__init.py__`
