@@ -1,26 +1,23 @@
-(note that any instance of FlaskApp should be replaced with yout app name)
+This is a list of the tools and environment used for the website
+
+* ubuntu 	16.04
+* apache 	2.4
+* python 	2.7
 
 
-ubuntu 	16.04
-apache 	2.4
-python 	2.7
+File Structure of notable files
 
 
-File Structure 
+`/var/www/...`
 
+`… FlaskApp/`
+	`…	FlaskApp/`
+		`…	__init.py__`
+		`…	static/`
+		`…	templates/`
+		`…	venv/`
 
-/var/www/...
-
-
-… FlaskApp/
-
-	…	FlaskApp/
-		…	__init.py__
-		…	static/
-		…	templates/
-		…	venv/
-
-	…	FlaskApp.wsgi
+	`…	FlaskApp.wsgi`
 
 
 
@@ -42,7 +39,10 @@ $ sudo service apache2 reload
 		OR
 $ sudo service apache2 restart
 
+
+
 If you're looking here for help, you have my condolences. Our advice is to work through the pain, and know that you'll be a better, stronger person once you break through to the other side.
 
+And don't forget to update the wiki once you figure it out! :smiley: 
 
 
