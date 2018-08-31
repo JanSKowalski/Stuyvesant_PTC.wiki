@@ -9,31 +9,31 @@ File Structure of notable files
 
 
 `/var/www/...
-    … FlaskApp/
+    … ptcFlaskApp/
 
-	…	FlaskApp/`
+	…	ptc/`
 
 		`…	__init.py__`
 		`…	static/`
 		`…	templates/`
 		`…	venv/`
 
-	`…	FlaskApp.wsgi`
+	`…	ptc.wsgi`
 
 
 
 /etc/apache2/sites-available/...
 
-	… 	FlaskApp.conf
+	… 	ptc.conf
 
 
-NOTE: FlaskApp.wsgi should be an executable
+NOTE: ptc.wsgi should be an executable
 
 
-$ cd /var/www/FlaskApp/FlaskApp/
+$ cd /var/www/ptc/ptc/
 $ . venv/bin/activate
 
-$ sudo a2ensite appname
+$ sudo a2ensite ptc
 
 
 $ sudo service apache2 reload
@@ -42,8 +42,5 @@ $ sudo service apache2 restart
 
 
 
-If you're looking here for help, you have my condolences. Our advice is to work through the pain, and know that you'll be a better, stronger person once you break through to the other side.
-
-And don't forget to update the wiki once you figure it out! :smiley: 
 
 
