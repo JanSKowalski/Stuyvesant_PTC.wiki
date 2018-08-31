@@ -12,6 +12,7 @@ File Structure of notable files
 
 `… FlaskApp/`
 	`…	FlaskApp/`
+
 		`…	__init.py__`
 		`…	static/`
 		`…	templates/`
