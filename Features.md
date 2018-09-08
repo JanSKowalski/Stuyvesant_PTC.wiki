@@ -13,7 +13,7 @@ As it happens, they also make for some pretty good reading as well. Enjoy, and c
 ## Features List
 This exists to let others know about the mountains we braved and capped. If you've been proud of your work, this is one place to mark it down.
 
-I can't imagine this becoming a competition-type thing. We're a community of builders, and I hope what we do today motivates tomorrow's generation.
+I can't imagine this becoming a competition-type thing. 
 
 Feel free to mix up the order. Organizing by name or year can get boring.
 
