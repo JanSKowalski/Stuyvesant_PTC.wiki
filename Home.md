@@ -34,7 +34,7 @@ You should then get a lot of depreciation warnings and the general output
  * Debugger PIN: 179-161-377
 `
 
-Open up local host(http://127.0.0.1:5000/) in your favorite browser and you're good to go!
+Open up [local host](http://127.0.0.1:5000/) in your favorite browser and you're good to go!
 
 
 
