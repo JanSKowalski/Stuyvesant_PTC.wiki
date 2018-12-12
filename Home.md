@@ -4,10 +4,11 @@
 
 Welcome to the wiki. We're kind of bare at the moment, but please help yourself to any knowledge we can offer you.
 
-If you're the sysadmin for the PTC site, there might be a check-list for you on a separate page, depending on if I get to it.
+If you're the sysadmin for the PTC site, there might be a check-list for you on a separate page, depending on if I get to it. If you're interested in reviving this project, feel free to contact me. I'll saturate the wiki when a demand for it becomes apparent.
+
 Twice a year, ~3,500 parents, ~280 student volunteers and one school administration will rely on you to run the site correctly. Other than maintaining a bug-free environment, your only other responsibility is to train the next sysadmin. Maintaining is boring though. You should be above your peers in web development ability by now, courtesy of the previous PTC sysadmin's training. Feel free to use the site as a testing grounds, and maybe even improve the site while you're at it.
 
-Also something of relative importance, this site was built in a python 2.7 environment. I don't know how back-wards compatible the python folks made 3.6, but this is something to keep in mind.
+Also something of relative importance, this site was built in a python 2.7 environment. I don't know how backwards compatible the python folks made 3.6, but this is something to keep in mind.
 
 ## Getting started
 
